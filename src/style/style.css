@@ -1,5 +1,12 @@
 
-@import url('https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Work+Sans:wght@200&display=swap');
+/* Police gardée sur le site, sans passer par Google */
+@font-face {
+  font-family: "Lato";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("../fonts/lato-300.woff2") format("woff2");
+}
 
 * {
   margin: 0;
